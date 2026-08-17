@@ -123,8 +123,6 @@ The analysis identified several clear patterns associated with credit default ri
 
 ## Model Performance
 
-## Model Performance
-
 Two classification models were developed and evaluated:
 
 - **Logistic Regression:** ROC-AUC = **0.7441**
